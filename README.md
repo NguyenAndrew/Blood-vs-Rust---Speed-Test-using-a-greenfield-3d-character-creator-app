@@ -18,8 +18,6 @@ Optimizing is extra work the computer does while building the app, so that the a
 
 The 54.55 seconds looks odd next to the other two, but there's a reason. Fully optimized Rust redoes almost the whole app after every change, while the other two mostly redo just the part you changed.
 
-## Take it with a grain of salt
+## Additional Notes
 
-This is one app on one laptop (a MacBook Pro with an M3 Pro chip), so yours could turn out differently. Some of the code also got better along the way, so Blood doesn't get all the credit.
-
-The report has the rest of the numbers and how I tested everything. The app itself isn't in this repo.
+This is one app on one laptop (a MacBook Pro with an M3 Pro chip), so yours could turn out differently. The report has the rest of the numbers and how I tested everything. The app itself isn't in this repo.
