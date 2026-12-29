@@ -2,7 +2,7 @@
 
 I have a desktop app for making 3D character models. It started out in Rust, and then I moved it to a language called Blood. I wanted to know which version was faster, so I timed them both.
 
-**[Here's the full report (PDF, 7 pages)](blood-vs-rust-speed.pdf)**
+**[Here's the full report (PDF, 7 pages)](Blood%20vs%20Rust%20speed.pdf)**
 
 ## What I found
 
